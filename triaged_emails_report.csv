@@ -1,0 +1,6 @@
+id,sender,subject,Category,Urgency
+101,ali@example.com,App crashing on login,Support,High
+102,sara@example.com,Pricing for enterprise plan,Sales,Medium
+103,ahmed@example.com,Invoice discrepancy,Billing,High
+104,zain@example.com,Feature inquiry,Sales,Medium
+105,hina@example.com,System error 500,Support,High
