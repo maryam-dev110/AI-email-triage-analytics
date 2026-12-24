@@ -18,11 +18,4 @@ A Python-based automation pipeline that ingests customer emails, classifies them
 • email_triage.py: Main Python script containing the classification and urgency detection logic.
 • triaged_emails_report.csv: Generated output report showing categorized customer emails.
 
-▶️ How to Run
 
-1. Install the required dependency:bash
-pip install pandas
-Use code with caution.
-2. Run the script:bash
-python email_triage.py
-Use code with caution.
